@@ -1,6 +1,6 @@
 # Md Alqurayish Sharkar
 
-> AI Product Engineer, Product Manager, and Founder of D-SAi, based in Dhaka, Bangladesh. 7+ years across product management, data science, and AI product development, much of it remote with teams in the UK, Germany, UAE, and USA. Leads an 8 person team at D-SAi that has launched four live products.
+> AI Product Engineer, Product Manager, and Founder of D-SAi, based in Dhaka, Bangladesh. 7+ years across product management, data science, and AI product development, much of it remote with teams in the UK, Germany, UAE, and USA. Leads an 8 person team at D-SAi that has launched five live products.
 
 ## Profile
 
@@ -27,6 +27,7 @@
 - [InboxPulse](https://inboxpulse.d-sai.com): AI powered shared WhatsApp inbox for teams
 - [ScanRoster](https://www.scanroster.com): rosters, QR attendance, and hours for hospitality teams
 - [D-SAi AI Studio](https://aistudio.d-sai.com): multi model AI workspace for business teams
+- [Career+](https://www.careerplas.com): AI CV review that shows why a CV is not getting interviews and what to fix first
 
 ## Expertise
 
