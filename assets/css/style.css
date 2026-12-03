@@ -26,12 +26,6 @@
 /* ==========================================================================
    Tokens
    ========================================================================== */
-@property --angle {
-  syntax: "<angle>";
-  inherits: false;
-  initial-value: 0deg;
-}
-
 :root {
   --bg: #ffffff;
   --bg-2: #f6f7fb;
@@ -427,7 +421,7 @@ a:hover { color: var(--ink); }
   position: relative;
   padding: 2px;
   border-radius: 30px;
-  background: conic-gradient(from var(--angle), rgb(91 69 224 / 85%), rgb(23 130 184 / 70%), rgb(11 13 23 / 6%) 35%, rgb(11 13 23 / 6%) 65%, rgb(91 69 224 / 85%));
+  background: conic-gradient(from 210deg, rgb(91 69 224 / 85%), rgb(23 130 184 / 70%), rgb(11 13 23 / 6%) 35%, rgb(11 13 23 / 6%) 65%, rgb(91 69 224 / 85%));
   box-shadow: 0 40px 80px -34px rgb(91 69 224 / 40%);
   transform-style: preserve-3d;
   transition: transform .6s var(--ease);
@@ -458,10 +452,6 @@ a:hover { color: var(--ink); }
   object-position: center bottom;
   transform: translateY(2%) scale(1.02);
 }
-@media (prefers-reduced-motion: no-preference) {
-  .portrait-frame { animation: spin-border 9s linear infinite; }
-}
-@keyframes spin-border { to { --angle: 360deg; } }
 
 .float-chip {
   position: absolute;
@@ -579,8 +569,8 @@ a:hover { color: var(--ink); }
   .js .hero-title em { animation: shimmer 3.2s var(--ease) .6s both; }
 }
 @keyframes enter {
-  from { opacity: 0; transform: translateY(24px); filter: blur(8px); }
-  to   { opacity: 1; transform: none; filter: blur(0); }
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: none; }
 }
 @keyframes rise {
   from { transform: translateY(18px); }
@@ -636,11 +626,10 @@ a:hover { color: var(--ink); }
   .js .reveal {
     opacity: 0;
     transform: translateY(32px) scale(.985);
-    filter: blur(6px);
-    transition: opacity .9s var(--ease), transform .9s var(--ease), filter .9s var(--ease);
+    transition: opacity .9s var(--ease), transform .9s var(--ease);
     transition-delay: var(--stagger, 0ms);
   }
-  .js .reveal.is-visible { opacity: 1; transform: none; filter: none; }
+  .js .reveal.is-visible { opacity: 1; transform: none; }
 }
 
 /* ==========================================================================

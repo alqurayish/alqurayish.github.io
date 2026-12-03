@@ -50,9 +50,9 @@
   <link rel="preload" as="font" href="assets/fonts/Inter-normal.woff2" type="font/woff2" crossorigin>
   <link rel="preload" as="font" href="assets/fonts/Sora.woff2" type="font/woff2" crossorigin>
   <link rel="preload" as="font" href="assets/fonts/InstrumentSerif-italic.woff2" type="font/woff2" crossorigin>
-  <link rel="preload" as="image" href="assets/img/portrait.webp" type="image/webp">
+  <link rel="preload" as="image" type="image/webp" imagesrcset="assets/img/portrait-400.webp 400w, assets/img/portrait-660.webp 660w, assets/img/portrait.webp 800w" imagesizes="(max-width: 360px) calc(100vw - 48px), 330px">
   <link rel="stylesheet" href="assets/css/style.css">
-  <script src="assets/js/clarity.js" async></script>
+  <script src="assets/js/clarity.js" defer></script>
   <script>document.documentElement.classList.add('js');</script>
 
   <script type="application/ld+json">
@@ -165,7 +165,7 @@
         <figure class="hero-portrait" data-enter style="--d:2">
           <div class="portrait-frame">
           <picture>
-            <source srcset="assets/img/portrait.webp" type="image/webp">
+            <source srcset="assets/img/portrait-400.webp 400w, assets/img/portrait-660.webp 660w, assets/img/portrait.webp 800w" sizes="(max-width: 360px) calc(100vw - 48px), 330px" type="image/webp">
             <img src="assets/img/portrait.png" width="800" height="800" alt="Portrait of Md Alqurayish Sharkar in a navy blazer with arms crossed" fetchpriority="high">
           </picture>
           <span class="float-chip chip-a" aria-hidden="true"><b>4</b> products live</span>
@@ -181,10 +181,10 @@
         </figure>
 
         <dl class="hero-stats" data-enter style="--d:5">
-          <div><dt>Years in product, data &amp; AI</dt><dd data-count="7" data-suffix="+">7+</dd></div>
-          <div><dt>Products built at D-SAi</dt><dd data-count="5">5</dd></div>
-          <div><dt>Person product &amp; engineering team</dt><dd data-count="8">8</dd></div>
-          <div><dt>Client markets: UK, DE, UAE, US</dt><dd data-count="4">4</dd></div>
+          <div><dt>Years in product, data &amp; AI</dt><dd>7+</dd></div>
+          <div><dt>Products built at D-SAi</dt><dd>5</dd></div>
+          <div><dt>Person product &amp; engineering team</dt><dd>8</dd></div>
+          <div><dt>Client markets: UK, DE, UAE, US</dt><dd>4</dd></div>
         </dl>
       </div>
       </div>
@@ -388,7 +388,7 @@
           <article class="product reveal" aria-labelledby="p-retainclm" style="--tint: 16 185 129">
             <a class="product-shot" href="https://retainclm.com" target="_blank" rel="noopener" tabindex="-1">
               <span class="logo-tile">
-                <img src="assets/img/logo-retainclm.png" width="256" height="256" loading="lazy" decoding="async" alt="RetainCLM logo">
+                <img src="assets/img/logo-retainclm.webp" width="256" height="256" loading="lazy" decoding="async" alt="RetainCLM logo">
               </span>
             </a>
             <div class="product-body">
@@ -432,7 +432,7 @@
           <article class="product reveal" aria-labelledby="p-inboxpulse" style="--tint: 20 150 140">
             <a class="product-shot" href="https://inboxpulse.d-sai.com" target="_blank" rel="noopener" tabindex="-1">
               <span class="logo-tile">
-                <img src="assets/img/logo-inboxpulse.png" width="256" height="256" loading="lazy" decoding="async" alt="InboxPulse logo">
+                <img src="assets/img/logo-inboxpulse.webp" width="256" height="256" loading="lazy" decoding="async" alt="InboxPulse logo">
               </span>
             </a>
             <div class="product-body">
