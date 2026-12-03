@@ -1073,6 +1073,7 @@ html:not(.js) .approach-panel + .approach-panel { margin-top: 20px; }
 .cred-block h3 { font-size: .74rem; letter-spacing: .14em; text-transform: uppercase; color: var(--cyan); margin-bottom: 16px; }
 .cred-main { font-family: var(--display); font-weight: 600; font-size: 1.45rem; letter-spacing: -0.025em; line-height: 1.25; margin-bottom: 8px; }
 .cred-sub { color: var(--muted); }
+.nowrap { white-space: nowrap; }
 .creds { max-width: 640px; }
 
 /* ==========================================================================
