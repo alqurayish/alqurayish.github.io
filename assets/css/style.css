@@ -710,6 +710,8 @@ a:hover { color: var(--ink); }
 .role-body > ul:not(.chips):not(.plain-list) { padding-left: 18px; color: var(--ink-2); max-width: 74ch; }
 .role-body > ul:not(.chips):not(.plain-list) li + li { margin-top: 7px; }
 .role-body > ul li::marker { color: var(--violet); }
+.role-impact { margin-top: 12px; color: var(--ink-2); max-width: 74ch; }
+.role-impact strong { color: var(--ink); font-weight: 600; }
 .plain-list { list-style: none; color: var(--ink-2); margin-top: 10px; }
 .plain-list li + li { margin-top: 6px; }
 .plain-list strong { color: var(--ink); font-weight: 600; }
@@ -883,6 +885,7 @@ a:hover { color: var(--ink); }
 }
 .badge-live { background: rgb(21 128 61 / 8%); color: var(--live); border: 1px solid rgb(21 128 61 / 25%); }
 .badge-live::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; box-shadow: 0 0 8px currentColor; }
+.badge-demo { background: rgb(154 88 0 / 8%); color: var(--warn); border: 1px solid rgb(154 88 0 / 25%); }
 .badge-progress { background: rgb(154 88 0 / 8%); color: var(--warn); border: 1px solid rgb(154 88 0 / 25%); margin: 0 0 0 6px; }
 
 .case {
@@ -938,6 +941,8 @@ a:hover { color: var(--ink); }
   border-style: dashed;
 }
 .also strong { color: var(--ink); }
+.also-title { font-family: var(--display); font-size: 1.05rem; letter-spacing: -0.01em; color: var(--ink); margin-bottom: 10px; }
+.also-list li + li { margin-top: 10px; }
 
 /* ==========================================================================
    Expertise

@@ -1,6 +1,6 @@
 # Md Alqurayish Sharkar
 
-> AI Product Engineer, Product Manager, and Founder of D-SAi, based in Dhaka, Bangladesh. 7+ years across product management, data science, and AI product development, much of it remote with teams in the UK, Germany, UAE, and USA. Leads an 8 person team at D-SAi that has launched five live products.
+> AI Product Engineer, Product Manager, and Founder of D-SAi, based in Dhaka, Bangladesh. 7+ years across product management, data science, and AI product development, much of it remote with teams in the UK, Germany, UAE, and USA. Leads an 8 person team at D-SAi that has built five products, four of them live.
 
 ## Profile
 
@@ -13,21 +13,27 @@
 
 ## Experience
 
-- Founder and AI Product Engineer, D-SAi (Jan 2025 – present)
-- Business Analyst, LLM Evaluator, Turing, USA (Jan 2026 – Apr 2026)
+- Founder and AI Product Engineer, D-SAi (Jan 2025 – present): leads an 8 person team; built an n8n attendance pipeline matching staff messages against 1,400 staff and 183 restaurants
+- LLM Evaluator and Business Analyst, Turing, USA (Jan 2026 – Apr 2026)
 - Data Analyst, Analytic Company GmbH, Germany (Jul 2022 – present)
 - Product Manager, Plagit, UAE (Mar 2023 – Apr 2025): full lifecycle of a hospitality staffing SaaS launched in the UK, UAE, and Italy
 - Data Analyst, MH Premier Staffing Solutions, UK (Apr 2022 – Feb 2023)
 - Reporting Analyst, Sheba Platform Ltd (Mar 2021 – Jun 2022)
 - Earlier: E-Zone HRM (2020 – 2021), bKash (2018 – 2020)
 
-## Products launched at D-SAi
+## Products built at D-SAi
 
-- [RetainCLM](https://retainclm.com): AI customer lifecycle management platform that predicts churn and acts on it
-- [InboxPulse](https://inboxpulse.d-sai.com): AI powered shared WhatsApp inbox for teams
-- [ScanRoster](https://www.scanroster.com): rosters, QR attendance, and hours for hospitality teams
-- [D-SAi AI Studio](https://aistudio.d-sai.com): multi model AI workspace for business teams
-- [Career+](https://www.careerplas.com): AI CV review that shows why a CV is not getting interviews and what to fix first
+- [RetainCLM](https://retainclm.com): AI customer lifecycle and retention SaaS that predicts churn and acts on it (demo)
+- [InboxPulse](https://inboxpulse.d-sai.com): AI team inbox for WhatsApp, Messenger, Instagram, and web chat (live)
+- [ScanRoster](https://www.scanroster.com): rosters, QR attendance, and hours for hospitality teams (live; about 30 restaurants and 500 staff)
+- [D-SAi AI Studio](https://aistudio.d-sai.com): multi model AI workspace for business teams (live)
+- [Career+](https://www.careerplas.com): AI CV review that scores a CV against a target role and returns prioritised gaps and fixes (live)
+
+## Selected projects
+
+- [ChemReady](https://github.com/alqurayish/chemready): AI extraction of chemical safety data sheets into an audit ready inventory, with source tracing, human review, and eval gating
+- [Shabdo](https://shabdo.d-sai.com): walkie-talkie style voice messaging web app for close friends
+- Kaggle Madinah Ethical AI Competition: LightGBM pipeline for missing sensor data prediction
 
 ## Expertise
 
