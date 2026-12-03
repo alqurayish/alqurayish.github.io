@@ -4,7 +4,7 @@
 
 ## Profile
 
-- [Portfolio](https://alqurayish.github.io/): experience, products, expertise, approach, credentials, and contact
+- [Portfolio](https://alqurayish.github.io/): experience, products, expertise, approach, education, and contact
 - [Resume (PDF)](https://alqurayish.github.io/CV_of_Md_Alqurayish_Sharkar.pdf)
 - [LinkedIn](https://www.linkedin.com/in/alqurayishsharkar/)
 - [GitHub](https://github.com/alqurayish)
@@ -42,8 +42,6 @@
 - Data science and analytics: SQL, Python, predictive models, experiments, BI dashboards, churn models
 - Engineering and delivery: system design, Python backends and APIs, web and mobile delivery, AWS
 
-## Education and certifications
+## Education
 
 - B.Sc. in Electrical and Electronic Engineering, Varendra University (2014 – 2018)
-- Agentic AI with LLMs (aiQUEST); Building AI Products: Prototyping Essentials (LinkedIn Learning); Career Essentials in Data Analysis (Microsoft and LinkedIn)
-- In progress: AI Engineering Career Track and Mastering AWS and DevOps (Poridhi.io)
