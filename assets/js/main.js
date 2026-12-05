@@ -40,23 +40,20 @@
   }
 
   // Smooth (inertia) scrolling with Lenis. Wheel input only: touch keeps native
-  // scrolling. The frame loop runs only while a smooth scroll is in progress.
-  if (!reduceMotion && typeof window.Lenis === 'function') {
-    const lenis = new window.Lenis({ lerp: 0.08, autoRaf: false, allowNestedScroll: true });
-    let frame = 0;
-    const tick = (time) => {
-      frame = 0;
-      lenis.raf(time);
-      if (lenis.isScrolling === 'smooth') frame = requestAnimationFrame(tick);
-    };
-    const wake = () => {
-      if (frame) return;
-      lenis.time = performance.now();
-      frame = requestAnimationFrame(tick);
-    };
-    const scrollTo = lenis.scrollTo.bind(lenis);
-    lenis.scrollTo = (target, options) => { scrollTo(target, options); wake(); };
-    lenis.on('virtual-scroll', wake);
+  // scrolling. One instance for the page, driven by Lenis' own single frame loop.
+  // A fixed-length ease-out makes every scroll finish cleanly instead of
+  // creeping the last few pixels.
+  if (!reduceMotion && typeof window.Lenis === 'function' && !window.__lenis) {
+    const lenis = new window.Lenis({
+      autoRaf: true,
+      duration: 1,
+      easing: (t) => 1 - Math.pow(1 - t, 4), // easeOutQuart
+      smoothWheel: true,
+      syncTouch: false,
+      allowNestedScroll: true,
+    });
+    window.__lenis = lenis;
+    window.addEventListener('pagehide', (e) => { if (!e.persisted) lenis.destroy(); });
 
     // In-page anchor links glide to their section, keeping the scroll-padding offset
     document.addEventListener('click', (e) => {

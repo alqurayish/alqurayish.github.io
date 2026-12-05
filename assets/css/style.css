@@ -85,7 +85,8 @@ body {
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
-  overflow-x: hidden;
+  overflow-x: hidden; /* fallback for browsers without clip */
+  overflow-x: clip;   /* clips sideways overflow without making body a scroll container */
 }
 
 ::selection { background: rgb(91 69 224 / 18%); color: var(--ink); }
@@ -652,6 +653,8 @@ a:hover { color: var(--ink); }
 
 /* Smooth scrolling (Lenis) */
 html.lenis, html.lenis body { height: auto; }
+/* Lenis drives the scroll; native smooth scrolling would fight it */
+html.lenis, .lenis.lenis-smooth { scroll-behavior: auto !important; }
 .lenis:not(.lenis-autoToggle).lenis-stopped { overflow: clip; }
 .lenis [data-lenis-prevent], .lenis [data-lenis-prevent-wheel], .lenis [data-lenis-prevent-touch] { overscroll-behavior: contain; }
 .lenis.lenis-smooth iframe { pointer-events: none; }
