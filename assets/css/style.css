@@ -556,6 +556,16 @@ a:hover { color: var(--ink); }
   box-shadow: 0 0 0 3px rgb(21 128 61 / 14%);
 }
 .demo-dot { background: var(--warn); box-shadow: 0 0 0 3px rgb(154 88 0 / 14%); }
+@media (min-width: 960px) {
+  /* Desktop: compact pills, all on one row */
+  .shipped-list { flex-wrap: nowrap; gap: 6px; }
+  .shipped-list a { min-height: 38px; padding: 0 11px; gap: 6px; font-size: .84rem; white-space: nowrap; }
+}
+@media (min-width: 1120px) {
+  /* Wide screens: label and pills share the row */
+  .hero-shipped { flex-wrap: nowrap; gap: 14px; padding-inline: clamp(20px, 3vw, 40px); }
+  .shipped-label { flex: none; white-space: nowrap; }
+}
 
 @media (min-width: 960px) {
   .hero-grid {
