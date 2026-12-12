@@ -36,19 +36,19 @@
   --line-strong: rgb(11 13 23 / 14%);
   --on-accent: #ffffff;
 
-  --violet: #5b45e0;
-  --violet-deep: #4a35cf;
+  --violet: #0e7c86; /* accent (teal) */
+  --violet-deep: #0a6470;
   --cyan: #0a76a3;
   --champagne: #b08a3e;
   --live: #15803d;
   --warn: #9a5800;
-  --grad: linear-gradient(115deg, #4b32d6 0%, #6a4cf2 40%, #1782b8 100%);
-  --grad-btn: linear-gradient(115deg, #6a50ee 0%, #5543e0 45%, #2f6fe0 100%);
+  --grad: linear-gradient(115deg, #0a5f68 0%, #0e7c86 40%, #0a76a3 100%);
+  --grad-btn: linear-gradient(115deg, #0e7c86 0%, #0b6d76 45%, #0a5f8a 100%);
 
   --glass-bg: linear-gradient(140deg, rgb(255 255 255 / 78%), rgb(255 255 255 / 52%));
   --glass-border: rgb(11 13 23 / 8%);
   --glass-blur: 18px;
-  --glass-shadow: inset 0 1px 0 #fff, 0 1px 2px rgb(11 13 23 / 4%), 0 24px 60px -32px rgb(40 30 120 / 22%);
+  --glass-shadow: inset 0 1px 0 #fff, 0 1px 2px rgb(11 13 23 / 4%), 0 24px 60px -32px rgb(8 60 66 / 22%);
 
   --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --display: "Sora", "Inter", system-ui, sans-serif;
@@ -89,7 +89,7 @@ body {
   overflow-x: clip;   /* clips sideways overflow without making body a scroll container */
 }
 
-::selection { background: rgb(91 69 224 / 18%); color: var(--ink); }
+::selection { background: rgb(14 124 134 / 18%); color: var(--ink); }
 
 img { display: block; max-width: 100%; height: auto; }
 h1, h2, h3, h4 { margin: 0; line-height: 1.12; font-weight: 600; }
@@ -166,11 +166,11 @@ a:hover { color: var(--ink); }
 }
 .orb-1 {
   top: -38vmax; left: -22vmax;
-  background: radial-gradient(circle at center, rgb(123 104 245 / 11%), rgb(123 104 245 / 0%) 62%);
+  background: radial-gradient(circle at center, rgb(32 160 170 / 11%), rgb(32 160 170 / 0%) 62%);
 }
 .orb-2 {
   top: 10vmax; right: -34vmax;
-  background: radial-gradient(circle at center, rgb(70 180 240 / 10%), rgb(70 180 240 / 0%) 60%);
+  background: radial-gradient(circle at center, rgb(60 190 200 / 10%), rgb(60 190 200 / 0%) 60%);
 }
 .orb-3 {
   bottom: -46vmax; left: 10vmax;
@@ -233,7 +233,7 @@ a:hover { color: var(--ink); }
   inset: 0;
   z-index: -1;
   border-radius: inherit;
-  background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgb(91 69 224 / 8%), transparent 45%);
+  background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgb(14 124 134 / 8%), transparent 45%);
   opacity: 0;
   transition: opacity .4s var(--ease);
   pointer-events: none;
@@ -265,10 +265,10 @@ a:hover { color: var(--ink); }
   background-size: 160% 100%;
   background-position: 0% 0;
   color: var(--on-accent);
-  box-shadow: 0 10px 30px -12px rgb(91 69 224 / 45%), inset 0 1px 0 rgb(255 255 255 / 40%);
+  box-shadow: 0 10px 30px -12px rgb(14 124 134 / 45%), inset 0 1px 0 rgb(255 255 255 / 40%);
   transition: transform .35s var(--ease), box-shadow .35s var(--ease), background-position .6s var(--ease);
 }
-.btn-primary:hover { color: var(--on-accent); background-position: 100% 0; box-shadow: 0 16px 40px -12px rgb(47 111 224 / 45%), inset 0 1px 0 rgb(255 255 255 / 40%); }
+.btn-primary:hover { color: var(--on-accent); background-position: 100% 0; box-shadow: 0 16px 40px -12px rgb(10 118 163 / 45%), inset 0 1px 0 rgb(255 255 255 / 40%); }
 .btn-secondary {
   background: rgb(255 255 255 / 80%);
   color: var(--ink);
@@ -316,8 +316,8 @@ a:hover { color: var(--ink); }
   inset: 8% 6% -4%;
   border-radius: 48px;
   background:
-    radial-gradient(60% 70% at 20% 30%, rgb(106 80 238 / 22%), transparent 70%),
-    radial-gradient(50% 60% at 85% 60%, rgb(47 111 224 / 18%), transparent 70%);
+    radial-gradient(60% 70% at 20% 30%, rgb(14 124 134 / 22%), transparent 70%),
+    radial-gradient(50% 60% at 85% 60%, rgb(10 118 163 / 18%), transparent 70%);
   filter: blur(40px);
   pointer-events: none;
 }
@@ -327,7 +327,7 @@ a:hover { color: var(--ink); }
   padding: var(--hero-pad) var(--hero-pad) 0;
   border-radius: 36px;
   background: linear-gradient(140deg, rgb(255 255 255 / 86%), rgb(255 255 255 / 62%));
-  box-shadow: inset 0 1px 0 #fff, 0 1px 2px rgb(11 13 23 / 4%), 0 40px 100px -40px rgb(40 30 120 / 30%);
+  box-shadow: inset 0 1px 0 #fff, 0 1px 2px rgb(11 13 23 / 4%), 0 40px 100px -40px rgb(8 60 66 / 30%);
 }
 
 .hero-grid {
@@ -424,7 +424,7 @@ a:hover { color: var(--ink); }
   text-decoration: none;
   transition: border-color .25s, color .25s, translate .35s var(--ease);
 }
-.hero-links a:hover { border-color: rgb(91 69 224 / 45%); color: var(--violet); translate: 0 -2px; }
+.hero-links a:hover { border-color: rgb(14 124 134 / 45%); color: var(--violet); translate: 0 -2px; }
 
 /* Portrait */
 .hero-portrait { margin: 0; justify-self: start; width: min(100%, 330px); }
@@ -432,8 +432,8 @@ a:hover { color: var(--ink); }
   position: relative;
   padding: 2px;
   border-radius: 30px;
-  background: conic-gradient(from 210deg, rgb(91 69 224 / 85%), rgb(23 130 184 / 70%), rgb(11 13 23 / 6%) 35%, rgb(11 13 23 / 6%) 65%, rgb(91 69 224 / 85%));
-  box-shadow: 0 40px 80px -34px rgb(91 69 224 / 40%);
+  background: conic-gradient(from 210deg, rgb(14 124 134 / 85%), rgb(23 130 184 / 70%), rgb(11 13 23 / 6%) 35%, rgb(11 13 23 / 6%) 65%, rgb(14 124 134 / 85%));
+  box-shadow: 0 40px 80px -34px rgb(14 124 134 / 40%);
   transform-style: preserve-3d;
   transition: transform .6s var(--ease);
 }
@@ -443,7 +443,7 @@ a:hover { color: var(--ink); }
   inset: 12% 10% -6%;
   z-index: -1;
   border-radius: 50%;
-  background: radial-gradient(circle, rgb(123 104 245 / 30%), transparent 70%);
+  background: radial-gradient(circle, rgb(32 160 170 / 30%), transparent 70%);
   filter: blur(30px);
 }
 .portrait-frame picture {
@@ -452,9 +452,9 @@ a:hover { color: var(--ink); }
   overflow: hidden;
   background:
     radial-gradient(60% 55% at 50% 38%, #ffffff 0%, rgb(255 255 255 / 0%) 70%),
-    radial-gradient(90% 70% at 15% 10%, rgb(106 80 238 / 22%), transparent 70%),
-    radial-gradient(80% 70% at 90% 90%, rgb(47 111 224 / 20%), transparent 70%),
-    linear-gradient(160deg, #f1efff 0%, #e6ecff 100%);
+    radial-gradient(90% 70% at 15% 10%, rgb(14 124 134 / 22%), transparent 70%),
+    radial-gradient(80% 70% at 90% 90%, rgb(10 118 163 / 20%), transparent 70%),
+    linear-gradient(160deg, #ecf7f7 0%, #e4f0f4 100%);
 }
 .portrait-frame img {
   width: 100%;
@@ -521,7 +521,7 @@ a:hover { color: var(--ink); }
   padding: 6px clamp(6px, 2vw, 24px);
   border-top: 1px solid var(--line);
   border-radius: 0 0 36px 36px;
-  background: linear-gradient(90deg, rgb(106 80 238 / 5%), rgb(47 111 224 / 4%));
+  background: linear-gradient(90deg, rgb(14 124 134 / 5%), rgb(10 118 163 / 4%));
 }
 .hero-stats > div {
   display: flex;
@@ -617,7 +617,7 @@ a:hover { color: var(--ink); }
   width: 6px; height: 6px;
   border-radius: 50%;
   background: var(--violet);
-  box-shadow: 0 0 0 3px rgb(91 69 224 / 15%);
+  box-shadow: 0 0 0 3px rgb(14 124 134 / 15%);
 }
 
 .section-head { max-width: 780px; margin-bottom: clamp(40px, 5vw, 64px); }
@@ -708,7 +708,7 @@ html.lenis, .lenis.lenis-smooth { scroll-behavior: auto !important; }
    ========================================================================== */
 .work-grid { display: grid; gap: 20px; align-items: start; }
 .work-card {
-  --tint: 91 69 224;
+  --tint: 14 124 134;
   --tint-ink: color-mix(in srgb, rgb(var(--tint)) 72%, #0b0d17);
   display: flex;
   flex-direction: column;
@@ -795,7 +795,7 @@ html.lenis, .lenis.lenis-smooth { scroll-behavior: auto !important; }
   border-radius: 50%;
   background: var(--bg);
   border: 2px solid var(--violet);
-  box-shadow: 0 0 0 4px rgb(91 69 224 / 12%), 0 0 12px rgb(91 69 224 / 40%);
+  box-shadow: 0 0 0 4px rgb(14 124 134 / 12%), 0 0 12px rgb(14 124 134 / 40%);
 }
 .role-meta { display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: baseline; }
 .role-dates { margin: 0; font-family: var(--display); font-weight: 600; font-size: .92rem; color: var(--ink); font-variant-numeric: tabular-nums; }
@@ -835,14 +835,14 @@ html.lenis, .lenis.lenis-smooth { scroll-behavior: auto !important; }
   background: rgb(11 13 23 / 4%);
   transition: border-color .25s, color .25s, background-color .25s;
 }
-.chips li:hover { border-color: rgb(91 69 224 / 40%); color: var(--violet); background: rgb(91 69 224 / 6%); }
+.chips li:hover { border-color: rgb(14 124 134 / 40%); color: var(--violet); background: rgb(14 124 134 / 6%); }
 
 /* ==========================================================================
    Products
    ========================================================================== */
 .products { display: grid; gap: clamp(28px, 4vw, 48px); }
 .product {
-  --tint: 91 69 224;
+  --tint: 14 124 134;
   display: grid;
   gap: clamp(22px, 3vw, 36px);
   padding: clamp(12px, 1.6vw, 18px) clamp(12px, 1.6vw, 18px) clamp(22px, 3vw, 36px);
@@ -993,7 +993,7 @@ html.lenis, .lenis.lenis-smooth { scroll-behavior: auto !important; }
   transition: border-color .3s, background-color .3s;
 }
 .product-body > .case { grid-column: 1 / -1; margin: 0; }
-.case[open] { background: rgb(255 255 255 / 70%); border-color: rgb(91 69 224 / 30%); }
+.case[open] { background: rgb(255 255 255 / 70%); border-color: rgb(14 124 134 / 30%); }
 .case summary {
   display: flex;
   align-items: center;
@@ -1046,7 +1046,7 @@ html.lenis, .lenis.lenis-smooth { scroll-behavior: auto !important; }
    ========================================================================== */
 .expertise { display: grid; gap: 16px; }
 .skill-card {
-  --tint: 91 69 224;
+  --tint: 14 124 134;
   --tint-ink: color-mix(in srgb, rgb(var(--tint)) 72%, #0b0d17);
   overflow: hidden;
   padding: clamp(24px, 3vw, 34px);
@@ -1145,7 +1145,7 @@ html.lenis, .lenis.lenis-smooth { scroll-behavior: auto !important; }
   letter-spacing: .02em;
   color: var(--on-accent);
   background: var(--grad-btn);
-  box-shadow: 0 10px 24px -10px rgb(91 69 224 / 60%);
+  box-shadow: 0 10px 24px -10px rgb(14 124 134 / 60%);
   isolation: isolate;
   transition: color .45s var(--ease), box-shadow .45s var(--ease);
   transition-delay: var(--lit-delay, 0ms);
@@ -1280,7 +1280,7 @@ html.lenis, .lenis.lenis-smooth { scroll-behavior: auto !important; }
   right: -15%;
   top: -40%;
   border-radius: 50%;
-  background: radial-gradient(circle, rgb(123 104 245 / 16%), transparent 65%);
+  background: radial-gradient(circle, rgb(32 160 170 / 16%), transparent 65%);
   pointer-events: none;
 }
 .contact h2 { color: var(--ink); max-width: 18ch; }
@@ -1342,7 +1342,7 @@ html.lenis, .lenis.lenis-smooth { scroll-behavior: auto !important; }
   left: -15%;
   bottom: -60%;
   border-radius: 50%;
-  background: radial-gradient(circle, rgb(47 111 224 / 12%), transparent 65%);
+  background: radial-gradient(circle, rgb(10 118 163 / 12%), transparent 65%);
   pointer-events: none;
 }
 .footer-grid { display: grid; gap: 32px; }
@@ -1364,7 +1364,7 @@ html.lenis, .lenis.lenis-smooth { scroll-behavior: auto !important; }
   font-weight: 500;
   transition: background-color .25s, border-color .25s, transform .35s var(--ease);
 }
-.footer-social a:hover { border-color: rgb(91 69 224 / 40%); color: var(--violet); transform: translateY(-2px); }
+.footer-social a:hover { border-color: rgb(14 124 134 / 40%); color: var(--violet); transform: translateY(-2px); }
 .footer-col h2 {
   margin-bottom: 14px;
   font-family: var(--sans);
