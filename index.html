@@ -56,7 +56,7 @@
   <link rel="preload" as="font" href="assets/fonts/Sora.woff2" type="font/woff2" crossorigin>
   <link rel="preload" as="font" href="assets/fonts/InstrumentSerif-italic.woff2" type="font/woff2" crossorigin>
   <link rel="preload" as="image" type="image/webp" imagesrcset="assets/img/portrait-400.webp 400w, assets/img/portrait-660.webp 660w, assets/img/portrait.webp 800w" imagesizes="(max-width: 360px) calc(100vw - 48px), 330px">
-  <link rel="stylesheet" href="assets/css/style.css?v=2026121301">
+  <link rel="stylesheet" href="assets/css/style.css?v=2026121303">
   <script src="assets/js/clarity.js?v=2026120301" defer></script>
   <script>document.documentElement.classList.add('js');</script>
 
@@ -184,7 +184,7 @@
         "founder": {
           "@id": "https://alqurayish.github.io/#person"
         },
-        "description": "AI product studio founded by Md Alqurayish Sharkar, with an 8 person product and engineering team."
+        "description": "AI product studio founded by Md Alqurayish Sharkar, with an 8-person product and engineering team."
       },
       {
         "@type": "ItemList",
@@ -323,7 +323,7 @@
             From the first customer conversation to production, using AI only where it genuinely helps.
           </p>
           <p class="hero-support" data-enter style="--d:2">
-            As Founder of <span class="nowrap">D-SAi</span>, I lead an 8-person team that has built five products, four of them live, and I have delivered for teams in the UK, Germany, UAE, and USA.
+            As Founder of <span class="nowrap">D-SAi</span>, I lead an 8-person team that has built five products, four of them live, and I have delivered for teams in the UK, Germany, UAE and USA.
           </p>
           <div class="hero-actions" data-enter style="--d:3">
             <a class="btn btn-primary" href="#work">View my work</a>
@@ -350,12 +350,17 @@
           </figcaption>
         </figure>
 
-        <dl class="hero-stats" data-enter style="--d:5">
-          <div><dt>restaurants use ScanRoster daily</dt><dd>30</dd></div>
-          <div><dt>staff names matched by my AI agent</dt><dd>1,400</dd></div>
-          <div><dt>countries launched</dt><dd>3</dd></div>
-          <div><dt>of complete messages matched</dt><dd><span class="nowrap">95-97%</span></dd></div>
-        </dl>
+        <div class="hero-shipped" data-enter style="--d:5">
+          <p class="shipped-label" id="shipped-label">Products I've shipped</p>
+          <ul class="shipped-list" role="list" aria-labelledby="shipped-label">
+            <li><a href="https://www.scanroster.com" target="_blank" rel="noopener">ScanRoster<span class="live-dot" aria-hidden="true"></span><span class="visually-hidden"> (live, opens in a new tab)</span></a></li>
+            <li><a href="https://shifttracker.scanroster.com" target="_blank" rel="noopener">ShiftTracker<span class="live-dot" aria-hidden="true"></span><span class="visually-hidden"> (live, opens in a new tab)</span></a></li>
+            <li><a href="https://inboxpulse.d-sai.com" target="_blank" rel="noopener">InboxPulse<span class="live-dot" aria-hidden="true"></span><span class="visually-hidden"> (live, opens in a new tab)</span></a></li>
+            <li><a href="https://aistudio.d-sai.com" target="_blank" rel="noopener">AI Studio<span class="live-dot" aria-hidden="true"></span><span class="visually-hidden"> (live, opens in a new tab)</span></a></li>
+            <li><a href="https://careerplas.com" target="_blank" rel="noopener">Career+<span class="live-dot" aria-hidden="true"></span><span class="visually-hidden"> (live, opens in a new tab)</span></a></li>
+            <li><a href="https://retainclm.com" target="_blank" rel="noopener">RetainCLM<span class="live-dot demo-dot" aria-hidden="true"></span><span class="visually-hidden"> (demo, opens in a new tab)</span></a></li>
+          </ul>
+        </div>
       </div>
       </div>
     </section>

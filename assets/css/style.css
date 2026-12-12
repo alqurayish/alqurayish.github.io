@@ -138,7 +138,6 @@ a:hover { color: var(--ink); }
 
 .gradient-text,
 .hero-title em,
-.hero-stats dd,
 .float-chip b {
   background: var(--grad);
   -webkit-background-clip: text;
@@ -338,7 +337,7 @@ a:hover { color: var(--ink); }
 .hero-id { grid-area: id; }
 .hero-copy { grid-area: copy; min-width: 0; }
 .hero-portrait { grid-area: portrait; }
-.hero-stats { grid-area: stats; }
+.hero-shipped { grid-area: stats; }
 
 .eyebrow {
   display: flex;
@@ -513,43 +512,50 @@ a:hover { color: var(--ink); }
   box-shadow: 0 0 0 3px rgb(21 128 61 / 15%);
 }
 
-/* Stats */
-.hero-stats {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+/* Products I've shipped: slim strip of live product pills */
+.hero-shipped {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
   margin: 0 calc(-1 * var(--hero-pad));
-  padding: 6px clamp(6px, 2vw, 24px);
+  padding: 16px var(--hero-pad) 18px;
   border-top: 1px solid var(--line);
   border-radius: 0 0 36px 36px;
   background: linear-gradient(90deg, rgb(14 124 134 / 5%), rgb(10 118 163 / 4%));
 }
-.hero-stats > div {
-  display: flex;
-  flex-direction: column-reverse;
-  justify-content: flex-end;
-  align-items: center;
-  text-align: center;
-  gap: 6px;
-  padding: 18px 18px 16px;
-}
-.hero-stats > div:nth-child(n+3) { border-top: 1px solid var(--line); }
-.hero-stats > div:nth-child(even) { border-left: 1px solid var(--line); }
-.hero-stats dd {
-  font-family: var(--display);
+.shipped-label {
+  margin: 0;
+  font-size: .72rem;
   font-weight: 600;
-  font-size: clamp(2.1rem, 1.5rem + 2vw, 3rem);
-  line-height: 1;
-  letter-spacing: -0.04em;
-  font-variant-numeric: tabular-nums;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--muted);
 }
-.hero-stats dt { font-size: .84rem; color: var(--muted); line-height: 1.4; }
-
-@media (min-width: 720px) {
-  .hero-stats { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  .hero-stats > div:nth-child(n+3) { border-top: 0; }
-  .hero-stats > div + div { border-left: 1px solid var(--line); }
-  .hero-stats > div { padding: 22px 24px; }
+.shipped-list { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+.shipped-list a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0 14px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: rgb(255 255 255 / 80%);
+  color: var(--ink);
+  font-size: .88rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: border-color .25s, color .25s, background-color .25s, translate .35s var(--ease);
 }
+.shipped-list a:hover { border-color: rgb(14 124 134 / 45%); color: var(--violet); background: #fff; translate: 0 -2px; }
+.live-dot {
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  background: var(--live);
+  box-shadow: 0 0 0 3px rgb(21 128 61 / 14%);
+}
+.demo-dot { background: var(--warn); box-shadow: 0 0 0 3px rgb(154 88 0 / 14%); }
 
 @media (min-width: 960px) {
   .hero-grid {
@@ -562,7 +568,7 @@ a:hover { color: var(--ink); }
   }
   .hero-id { justify-self: end; align-self: end; width: min(100%, 330px); margin-bottom: 0; }
   .hero-portrait { justify-self: end; align-self: start; }
-  .hero-stats { margin-top: 32px; }
+  .hero-shipped { margin-top: 32px; }
 }
 
 /* Entrance sequence */
@@ -1429,11 +1435,11 @@ html.lenis, .lenis.lenis-smooth { scroll-behavior: auto !important; }
   .backdrop, .skip-link, .hero-actions, .hero-portrait, .product-shot, .work-media,
   .resume-actions, .contact-links, .site-footer, .text-link, .status-dot { display: none !important; }
   .js .reveal, .js [data-enter] { opacity: 1 !important; transform: none !important; filter: none !important; animation: none !important; }
-  .hero-card, .hero-stats, .pillar, .role-body, .product, .skill-card, .work-card, .step, .cred-block, .glance, .contact-inner, .also {
+  .hero-card, .hero-shipped, .pillar, .role-body, .product, .skill-card, .work-card, .step, .cred-block, .glance, .contact-inner, .also {
     background: none !important; border: 0 !important; box-shadow: none !important;
     -webkit-backdrop-filter: none !important; backdrop-filter: none !important; padding: 4pt 0 !important;
   }
-  .hero-title em, .hero-stats dd, .gradient-text { background: none; color: #000; }
+  .hero-title em, .gradient-text { background: none; color: #000; }
   .section, .hero { padding-block: 12pt; }
   .hero-grid, .about-grid, .product, .product-body, .product-facts, .resume-grid, .creds, .expertise, .role, .work-grid, .stepper { display: block; }
   .product-facts > div { border: 0; padding: 2pt 0; background: none; }
