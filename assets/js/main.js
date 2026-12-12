@@ -73,29 +73,16 @@
     });
   }
 
-  // Approach tabs (WAI-ARIA tabs pattern)
-  document.querySelectorAll('[data-tabs]').forEach((root) => {
-    const tabs = [...root.querySelectorAll('[role="tab"]')];
-    const panels = tabs.map((t) => document.getElementById(t.getAttribute('aria-controls')));
-    const select = (index, focus) => {
-      tabs.forEach((tab, i) => {
-        const active = i === index;
-        tab.setAttribute('aria-selected', String(active));
-        tab.tabIndex = active ? 0 : -1;
-        panels[i].hidden = !active;
-      });
-      if (focus) tabs[index].focus();
-    };
-    tabs.forEach((tab, i) => {
-      tab.addEventListener('click', () => select(i, false));
-      tab.addEventListener('keydown', (e) => {
-        const keys = { ArrowRight: i + 1, ArrowDown: i + 1, ArrowLeft: i - 1, ArrowUp: i - 1, Home: 0, End: tabs.length - 1 };
-        if (!(e.key in keys)) return;
-        e.preventDefault();
-        select((keys[e.key] + tabs.length) % tabs.length, true);
-      });
-    });
-    select(0, false);
+  // Approach stepper: steps light up in sequence once when the section is in view.
+  // CSS only dims steps under prefers-reduced-motion: no-preference, so with reduced
+  // motion (or no JS) all steps simply show lit.
+  document.querySelectorAll('[data-stepper]').forEach((stepper) => {
+    const light = () => stepper.classList.add('is-lit');
+    if (reduceMotion || !('IntersectionObserver' in window)) { light(); return; }
+    const io = new IntersectionObserver((entries, obs) => {
+      if (entries.some((e) => e.isIntersecting)) { light(); obs.disconnect(); }
+    }, { threshold: 0.5 });
+    io.observe(stepper);
   });
 
   // Print: expand case studies so they appear on paper
@@ -114,7 +101,7 @@
 
   // Pointer spotlight on glass cards
   if (finePointer) {
-    document.querySelectorAll('.pillar, .role-body, .product, .skill-card, .cred-block, .glance, .contact-inner, .hero-card').forEach((card) => {
+    document.querySelectorAll('.pillar, .role-body, .product, .work-card, .skill-card, .cred-block, .glance, .contact-inner, .hero-card').forEach((card) => {
       card.classList.add('spot');
       card.addEventListener('pointermove', (e) => {
         const r = card.getBoundingClientRect();

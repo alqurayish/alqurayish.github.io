@@ -1,47 +1,54 @@
 # Md Alqurayish Sharkar
 
-> AI Product Engineer, Product Manager, and Founder of D-SAi, based in Dhaka, Bangladesh. 7+ years across product management, data science, and AI product development, much of it remote with teams in the UK, Germany, UAE, and USA. Leads an 8 person team at D-SAi that has built five products, four of them live.
+> Md Alqurayish Sharkar is an AI Product Engineer and the founder of D-SAi, based in Dhaka, Bangladesh and working remotely with teams worldwide. He builds AI products from the first customer conversation to production.
 
-## Profile
+Also written as: Alqurayish Sharkar, Md. Alqurayish Sharkar, Al Qurayish Sharkar.
 
-- [Portfolio](https://alqurayish.github.io/): experience, products, expertise, approach, education, and contact
-- [Resume (PDF)](https://alqurayish.github.io/CV_of_Md_Alqurayish_Sharkar.pdf)
+## Key facts
+
+- Role: AI Product Engineer; Founder of D-SAi (https://d-sai.com)
+- Location: Dhaka, Bangladesh; works remotely with teams worldwide
+- Experience: 7+ years across data, product, and AI
+- Team: leads an 8 person product and engineering team at D-SAi
+- Products: five products built at D-SAi, four of them live, plus ShiftTracker, built on the ScanRoster core
+- Client markets: UK, Germany, UAE, and USA
+- Education: B.Sc. in Electrical and Electronic Engineering, Varendra University (2014 to 2018)
+- Specialities: AI product engineering, LLM applications, LLM evaluation, RAG, AI agents, product management, data analytics, n8n automation
+
+## Links
+
+- [Portfolio](https://alqurayish.github.io/)
+- [Resume (PDF)](https://alqurayish.github.io/Md_Alqurayish_Sharkar_Resume.pdf)
 - [LinkedIn](https://www.linkedin.com/in/alqurayishsharkar/)
 - [GitHub](https://github.com/alqurayish)
-- Email: alqurayish@gmail.com
-- Availability: open to AI product and product management roles, consulting, and collaborations (remote)
+- [D-SAi](https://d-sai.com)
 
-## Experience
+## D-SAi
 
-- Founder and AI Product Engineer, D-SAi (Jan 2025 – present): leads an 8 person team; built an n8n attendance pipeline matching staff messages against 1,400 staff and 183 restaurants
-- LLM Evaluator and Business Analyst, Turing, USA (Jan 2026 – Apr 2026)
-- Data Analyst, Analytic Company GmbH, Germany (Jul 2022 – present)
-- Product Manager, Plagit, UAE (Mar 2023 – Apr 2025): full lifecycle of a hospitality staffing SaaS launched in the UK, UAE, and Italy
-- Data Analyst, MH Premier Staffing Solutions, UK (Apr 2022 – Feb 2023)
-- Reporting Analyst, Sheba Platform Ltd (Mar 2021 – Jun 2022)
-- Earlier: E-Zone HRM (2020 – 2021), bKash (2018 – 2020)
+D-SAi is the company Md Alqurayish Sharkar founded in January 2025. He handles Python backend work and system design and leads the team across web, mobile, design, and QA.
 
 ## Products built at D-SAi
 
-- [RetainCLM](https://retainclm.com): AI customer lifecycle and retention SaaS that predicts churn and acts on it (demo)
-- [InboxPulse](https://inboxpulse.d-sai.com): AI team inbox for WhatsApp, Messenger, Instagram, and web chat (live)
-- [ScanRoster](https://www.scanroster.com): rosters, QR attendance, and hours for hospitality teams (live; about 30 restaurants and 500 staff)
-- [D-SAi AI Studio](https://aistudio.d-sai.com): multi model AI workspace for business teams (live)
-- [Career+](https://www.careerplas.com): AI CV review that scores a CV against a target role and returns prioritised gaps and fixes (live)
+- [ScanRoster](https://www.scanroster.com): workforce management for hospitality with fraud-proof attendance, a shift cover engine, and multi-country payroll. Live; in daily use across about 30 restaurants and 500 staff.
+- [ShiftTracker](https://shifttracker.scanroster.com): one system for staffing agencies placing staff across many client restaurants, built on the ScanRoster core. Live.
+- [InboxPulse](https://inboxpulse.d-sai.com): AI team inbox for WhatsApp, Messenger, Instagram, and web chat. Live; used by 3 businesses.
+- [AI Studio](https://aistudio.d-sai.com): multi model AI workspace for business teams. Live.
+- [Career+](https://www.careerplas.com): AI CV review that scores a CV against a target role and returns prioritised gaps and fixes. Live.
+- [RetainCLM](https://retainclm.com): AI customer lifecycle and retention SaaS that predicts churn and acts on it. Demo.
 
-## Selected projects
+## Selected work
 
-- [ChemReady](https://github.com/alqurayish/chemready): AI extraction of chemical safety data sheets into an audit ready inventory, with source tracing, human review, and eval gating
-- [Shabdo](https://shabdo.d-sai.com): walkie-talkie style voice messaging web app for close friends
-- Kaggle Madinah Ethical AI Competition: LightGBM pipeline for missing sensor data prediction
+- AI attendance agent (client work): n8n, Google Gemini, and Google Sheets pipeline that turns WhatsApp shift messages into payroll-ready rows for a London staffing company, matched against 1,400 staff and 183 sites. 95 to 97% of messages with complete details matched correctly; unclear ones go to human review.
+- [ChemReady](https://github.com/alqurayish/chemready): AI extraction of chemical safety data sheets into an audit ready inventory, with source tracing, human review, and an eval gate.
+- [Shabdo](https://shabdo.d-sai.com): walkie-talkie style voice messaging web app.
+- Kaggle Madinah Ethical AI Competition: LightGBM pipeline for missing sensor data prediction.
 
-## Expertise
+## Experience
 
-- Product management: customer discovery, product strategy, roadmaps, PRDs, go to market, pricing, OKRs and KPIs
-- AI and intelligent systems: LLM applications, RAG, embeddings, AI agents, prompt and context engineering, LLM evaluation
-- Data science and analytics: SQL, Python, predictive models, experiments, BI dashboards, churn models
-- Engineering and delivery: system design, Python backends and APIs, web and mobile delivery, AWS
-
-## Education
-
-- B.Sc. in Electrical and Electronic Engineering, Varendra University (2014 – 2018)
+- Founder and AI Product Engineer, D-SAi (Jan 2025 to present)
+- LLM Evaluator and Business Analyst, Turing, USA (Jan 2026 to Apr 2026)
+- Data Analyst, Analytic Company GmbH, Germany (Jul 2022 to present)
+- Product Manager, Plagit, UAE (Mar 2023 to Apr 2025): hospitality staffing SaaS live in the UK, UAE, and Italy
+- Data Analyst, MH Premier Staffing Solutions, UK (Apr 2022 to Feb 2023)
+- Reporting Analyst, Sheba Platform Ltd (Mar 2021 to Jun 2022)
+- Earlier: E-Zone HRM (2020 to 2021), bKash (2018 to 2020)

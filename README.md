@@ -10,9 +10,9 @@ Live site: https://alqurayish.github.io/
 |---|---|
 | `index.html` | All page content (single page with section anchors) |
 | `assets/css/style.css` | Styles: tokens, layout, animation, print |
-| `assets/js/main.js` | Navigation, scroll reveals, approach tabs, print helper |
-| `assets/img/` | Portrait, product screenshots, social image, touch icon |
-| `CV_of_Md_Alqurayish_Sharkar.pdf` | Downloadable resume |
+| `assets/js/main.js` | Scroll reveals, smooth scrolling, approach stepper highlight, print helper |
+| `assets/img/` | Portrait, product logos, social image, touch icon |
+| `Md_Alqurayish_Sharkar_Resume.pdf` | Downloadable resume |
 | `favicon.svg`, `robots.txt`, `sitemap.xml`, `404.html` | Site metadata |
 | `.nojekyll` | Serve files as-is (no Jekyll build) |
 
@@ -39,5 +39,5 @@ The live site updates within a minute or two.
 
 ## Updating the resume
 
-Replace `CV_of_Md_Alqurayish_Sharkar.pdf` with the new file (same name), then update
+Replace `Md_Alqurayish_Sharkar_Resume.pdf` with the new file (same name), then update
 the matching text in `index.html` and the `lastmod` date in `sitemap.xml`.
